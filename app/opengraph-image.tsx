@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Sara da Silva — IT support engineer who builds";
+export const alt = "Sara da Silva — IT field engineer who builds";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -61,7 +61,7 @@ export default async function Image() {
             fontSize: 14,
           }}
         >
-          ISP support by day · shipping code by night
+          School IT by day · shipping code by night
         </div>
         <div
           style={{

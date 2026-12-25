@@ -39,8 +39,8 @@ const PRODUCTION: GearCard[] = [
 ];
 
 const LAB_GEAR: GearCard[] = [
-  { name: "MikroTik CCR1009-8G-1S-PC", badge: "LAB ROUTER", desc: "Secondhand 9-core TILERA 1GHz, 1GB RAM, RouterOS L6. Passive cooling. Lab gateway. Multi-router BGP, OSPF, MPLS practice for MTCNA/CCNA.", tags: ["VLAN 40", "9-core", "RouterOS L6", "MTCNA"] },
-  { name: "3× MikroTik hAP ac²", badge: "LAB", desc: "Three hAP ac² units as lab nodes. 3-router OSPF areas, eBGP peering, CAPsMAN wireless labs. Real RouterOS, real exam prep.", tags: ["VLAN 40", "RouterOS", "MTCNA/CCNA"] },
+  { name: "MikroTik CCR1009-8G-1S-PC", badge: "LAB ROUTER", desc: "Secondhand 9-core TILERA 1GHz, 1GB RAM, RouterOS L6. Passive cooling. Lab gateway. Multi-router BGP, OSPF, MPLS practice for MTCNA.", tags: ["VLAN 40", "9-core", "RouterOS L6", "MTCNA"] },
+  { name: "3× MikroTik hAP ac²", badge: "LAB", desc: "Three hAP ac² units as lab nodes. 3-router OSPF areas, eBGP peering, CAPsMAN wireless labs. Real RouterOS, real exam prep.", tags: ["VLAN 40", "RouterOS", "MTCNA"] },
   { name: "GWN7710 (unmanaged)", badge: "LAB SWITCH", desc: "Unmanaged L2 switch connecting lab routers. Flat L2 topology within VLAN 40. Good for STP practice and multi-router lab segments.", tags: ["VLAN 40", "Unmanaged", "STP practice"] },
 ];
 
@@ -83,7 +83,7 @@ const INFRA: ServiceCard[] = [
   { name: "Uptime Kuma", desc: "Self-hosted uptime monitor. Slack alerts on downtime. Better Stack heartbeat per device.", host: "ProDesk" },
   { name: "Docmost", desc: "Self-hosted documentation wiki. Internal runbooks, network diagrams, homelab notes. Postgres + Redis backend.", host: "ProDesk" },
   { name: "The Dude (CHR VM)", desc: "MikroTik network monitor. SNMP polls hAP ac², switch, NAS, APs. VLAN sub-maps. Slack webhook alerts.", host: "ProDesk · CHR VM" },
-  { name: "EVE-NG (VM)", desc: "Network emulation platform. Cisco IOS, Junos, and Arista topologies for CCNA/CCNP lab practice.", host: "ProDesk · KVM VM" },
+  { name: "EVE-NG (VM)", desc: "Network emulation platform. Cisco IOS, Junos, and Arista topologies for routing and switching practice.", host: "ProDesk · KVM VM" },
   { name: "Cloudflare Tunnel", desc: "Zero-trust remote access. HTTPS tunnel via Cloudflare edge — no open ports. DSM and services accessible externally.", host: "NAS · VLAN 99" },
   { name: "F1 Automation", desc: "Custom F1 race data project. Automatically grabs race schedules, results, and standings. Logs to file and notifies.", host: "ProDesk · custom" },
   { name: "Watchtower", desc: "Automatic Docker container updates. Pulls new images and recreates containers on schedule.", host: "ProDesk" },

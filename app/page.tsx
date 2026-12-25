@@ -100,7 +100,7 @@ export default function Home() {
           <FadeIn delay={0.05}>
             <p className="font-inter text-sm text-[#6B6B6B] leading-relaxed max-w-xl mb-12">
               Three areas of practice — networking, full-stack development, and cloud — built in parallel
-              through real work, real hardware, and 21 certifications.
+              through real work, real hardware, and 28 certifications.
             </p>
           </FadeIn>
 
@@ -175,7 +175,7 @@ export default function Home() {
 
           <FadeIn delay={0.05}>
             <p className="font-inter text-sm text-[#6B6B6B] leading-relaxed max-w-xl mb-4">
-              VLAN-segmented production network with a dedicated VLAN 40 lab segment for CCNA prep.
+              VLAN-segmented production network with a dedicated VLAN 40 lab segment for routing practice.
               MikroTik routing, Grandstream switching, Synology NAS, full Docker stack on an HP ProDesk,
               3× TP-Link HX510 Wi-Fi 6E mesh.
             </p>
@@ -238,14 +238,14 @@ export default function Home() {
           <FadeUp className="mb-6">
             <span className="font-mono text-xs text-[#CCFF00] tracking-widest uppercase">04 / CERTS</span>
             <h2 className="font-syne text-4xl sm:text-5xl font-bold text-[#F8F8F8] mt-3">
-              <GlitchText intensity="low">25 certs · 6 in progress</GlitchText>
+              <GlitchText intensity="low">28 certs · 5 in progress</GlitchText>
             </h2>
           </FadeUp>
 
           <FadeIn delay={0.03}>
             <p className="font-inter text-sm text-[#6B6B6B] leading-relaxed max-w-xl mb-8">
-              AWS, Microsoft Azure, IBM AI, Google, Cisco, MikroTik, Anthropic, Grandstream, Harvard — self-directed across
-              cloud, AI, networking, and software. MTCNA certified. CCNA in progress.
+              AWS, Microsoft Azure, IBM AI, Google, Cisco, MikroTik, Anthropic, Grandstream, Cambium, Harvard — self-directed across
+              cloud, AI, networking, and software. MTCNA certified.
             </p>
           </FadeIn>
 
@@ -253,7 +253,7 @@ export default function Home() {
             {[
               { label: "Cloud & Infra", to: 5, countStr: null, color: "#007BFF", issuers: "AWS · Microsoft" },
               { label: "AI & ML", to: null, countStr: "8 + 5 in progress", color: "#FF6B35", issuers: "IBM · Google · Anthropic" },
-              { label: "Networking", to: null, countStr: "5 + 1 in progress", color: "#CCFF00", issuers: "Cisco · Grandstream · MikroTik" },
+              { label: "Networking", to: 8, countStr: null, color: "#CCFF00", issuers: "Cisco · Grandstream · Cambium · MikroTik" },
               { label: "Software Eng", to: 2, countStr: null, color: "#F59E0B", issuers: "IBM · Harvard" },
               { label: "IT Support", to: 2, countStr: null, color: "#3ECF8E", issuers: "Google · Cisco" },
               { label: "Education", to: 3, countStr: null, color: "#9B59B6", issuers: "Yoobee · Massey · Whitecliffe" },
@@ -298,22 +298,21 @@ export default function Home() {
 
           <FadeIn delay={0.05}>
             <p className="font-inter text-base text-[#6B6B6B] leading-relaxed max-w-xl mb-4">
-              I&apos;m looking for the next role. Level 2 support, sysadmin, or full-stack engineering —
-              remote or New Plymouth-based.
+              I&apos;m an IT Field Engineer at Fusion Networks. Not job hunting, but open to a
+              conversation about systems, network, or cloud roles.
             </p>
             <p className="font-inter text-sm text-[#6B6B6B] leading-relaxed max-w-xl mb-10">
-              GMT+13. Online when London logs off. Useful for follow-the-sun coverage, off-hours incidents,
-              or shipping while the rest of the team sleeps.
+              I also take on web projects through Build With SDS and Appdoers.
             </p>
           </FadeIn>
 
           {/* Quick-fact tiles */}
           <StaggerGrid className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-10">
             {[
-              { label: "STATUS", value: "Open to work", color: "#CCFF00" },
+              { label: "STATUS", value: "Employed · Fusion Networks", color: "#CCFF00" },
               { label: "LOCATION", value: "New Plymouth, NZ", color: "#F8F8F8" },
               { label: "TIMEZONE", value: "GMT+13 · NZST", color: "#F8F8F8" },
-              { label: "OPEN TO", value: "Remote · Onsite NZ", color: "#F8F8F8" },
+              { label: "OPEN TO", value: "Conversations", color: "#F8F8F8" },
             ].map(({ label, value, color }) => (
               <StaggerItem key={label}>
                 <div className="bg-[#0F0F0F] border border-white/5 rounded-lg p-4">
@@ -327,9 +326,9 @@ export default function Home() {
           {/* Role targets */}
           <StaggerGrid className="grid sm:grid-cols-2 md:grid-cols-3 gap-3 mb-10">
             {[
-              { role: "Level 2 Technical Support", detail: "ISP, MSP, or enterprise. Fault escalation, provisioning, on-call." },
-              { role: "Sysadmin / Network Eng", detail: "Linux, Docker, MikroTik, VLAN segmentation, monitoring stacks." },
-              { role: "Full-Stack Engineering", detail: "React, Node.js, TypeScript, payments, APIs, end-to-end ownership." },
+              { role: "Systems & Endpoint", detail: "Active Directory, Entra ID, Intune, Google Workspace, Windows Server." },
+              { role: "Network Engineering", detail: "MikroTik, VLAN segmentation, LAN/WAN, VoIP, monitoring stacks." },
+              { role: "Cloud & Infrastructure", detail: "Azure, AWS, Hyper-V, VMware, Linux, Docker, hybrid environments." },
             ].map(({ role, detail }) => (
               <StaggerItem key={role}>
                 <div className="border border-white/5 bg-white/[0.02] rounded-lg p-4">

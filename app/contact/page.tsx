@@ -5,7 +5,7 @@ import { FadeUp, FadeIn, ScaleIn, SlideInLeft, StaggerGrid, StaggerItem } from "
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Open to Level 2 Technical Support, sysadmin, or full-stack engineering. Remote or New Plymouth-based.",
+  description: "Get in touch with Sara da Silva, IT Field Engineer and web developer in New Plymouth, NZ.",
 };
 
 function DynamicTimezone() {
@@ -34,17 +34,12 @@ export default function ContactPage() {
         <div className="space-y-6 mb-16 max-w-2xl">
           <SlideInLeft delay={0.05}>
             <p className="font-inter text-base text-[#6B6B6B] leading-relaxed">
-              I&apos;m looking for the next role. Open to Level 2 Technical Support, sysadmin, or full-stack engineering — remote or New Plymouth-based.
+              I&apos;m an IT Field Engineer at Fusion Networks, looking after schools across Taranaki. I&apos;m not job hunting, but I&apos;m open to a conversation about systems, network, or cloud roles.
             </p>
           </SlideInLeft>
           <SlideInLeft delay={0.1}>
             <p className="font-inter text-base text-[#6B6B6B] leading-relaxed">
-              GMT+13 means I&apos;m online when most of your team is asleep. Useful for follow-the-sun coverage, off-hours incidents, or shipping while London logs off.
-            </p>
-          </SlideInLeft>
-          <SlideInLeft delay={0.15}>
-            <p className="font-inter text-base text-[#6B6B6B] leading-relaxed">
-              Freelance, contract, or full-time. All considered.
+              I also take on web projects through Build With SDS and Appdoers.
             </p>
           </SlideInLeft>
         </div>
@@ -74,7 +69,7 @@ export default function ContactPage() {
               </StaggerItem>
               <StaggerItem>
                 <div className="font-mono text-[10px] text-[#6B6B6B] tracking-widest uppercase mb-1">AVAILABILITY</div>
-                <span className="font-mono text-xs text-[#F8F8F8]">Open to remote & onsite NZ</span>
+                <span className="font-mono text-xs text-[#F8F8F8]">Employed · open to conversations</span>
               </StaggerItem>
             </StaggerGrid>
           </div>

@@ -1,13 +1,13 @@
 [
   {
     "title": "Tampermonkey CRM Userscript",
-    "description": "Custom browser automation for my Primo CRM workflow. Watches the DOM for specific page states using MutationObserver and automatically pre-fills fields, surfaces account history, and adds keyboard shortcuts the default UI doesn't have. Cuts repetitive data entry out of every support interaction and keeps me faster during live calls.",
+    "description": "Custom browser automation I built for provisioning and CRM work at PrimoWireless. Watched the DOM for specific page states using MutationObserver and automatically pre-filled fields, surfaced account history, and added keyboard shortcuts the default UI didn't have. Cut repetitive data entry out of support interactions and sped up live calls.",
     "tech": ["Tampermonkey", "JavaScript", "MutationObserver"],
     "url": null
   },
   {
     "title": "Notion Knowledge Bases",
-    "description": "Three interconnected zero-to-hero study systems built while earning 21 certifications: Networking (OSI model through BGP, VLANs, OSPF, WireGuard), AI/ML (fundamentals through fine-tuning and RAG pipelines), and Software Dev (data structures, algorithms, system design). Roughly 400 cross-linked pages — a habit of building reference material I actually go back to.",
+    "description": "Three interconnected zero-to-hero study systems built while earning my certifications: Networking (OSI model through BGP, VLANs, OSPF, WireGuard), AI/ML (fundamentals through fine-tuning and RAG pipelines), and Software Dev (data structures, algorithms, system design). Roughly 400 cross-linked pages — a habit of building reference material I actually go back to.",
     "tech": ["Notion", "~400 pages", "cross-linked"],
     "url": null
   },

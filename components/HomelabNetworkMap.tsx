@@ -154,7 +154,7 @@ export default function HomelabNetworkMap() {
           {/* CCR1009 lab gateway */}
           <motion.g {...nf(0.1)} {...N(
             "MikroTik CCR1009-8G-1S-PC",
-            "9-core TILERA 1GHz · 1GB RAM · RouterOS L6 · 8×1G + 1×SFP(1G) · Passive cooling · Lab gateway · Connects to prod switch via VLAN 40 trunk · MTCNA/CCNA multi-router practice"
+            "9-core TILERA 1GHz · 1GB RAM · RouterOS L6 · 8×1G + 1×SFP(1G) · Passive cooling · Lab gateway · Connects to prod switch via VLAN 40 trunk · MTCNA multi-router practice"
           )}>
             <rect x="80" y="74" width="236" height="52" rx="6"
               fill="rgba(204,255,0,0.06)" stroke="#CCFF00" strokeWidth="1.5"/>
@@ -232,7 +232,7 @@ export default function HomelabNetworkMap() {
                 "STP / spanning tree practice",
                 "Wireshark packet capture on interfaces",
                 "EVE-NG on ProDesk for Cisco IOS/Junos",
-                "CCNA ACL, EtherChannel, NAT practice",
+                "Cisco ACL, EtherChannel, NAT practice",
               ].map((t, i) => (
                 <text key={i} x="46" y={370 + i * 16}
                   fontFamily="var(--font-mono,monospace)" fontSize="9" fill="#5A6600">

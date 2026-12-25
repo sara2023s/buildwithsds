@@ -164,7 +164,7 @@ export default function WorkPage() {
             Homelab / networking →
           </Link>
           <Link href="/certs" className="font-mono text-xs text-[#6B6B6B] hover:text-[#CCFF00] transition-colors">
-            25 certifications →
+            28 certifications →
           </Link>
           <Link href="/about" className="font-mono text-xs text-[#6B6B6B] hover:text-[#CCFF00] transition-colors">
             About me →
