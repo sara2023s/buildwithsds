@@ -7,7 +7,7 @@ import { FadeUp, FadeIn, BlurIn, StaggerGrid, StaggerItem } from "@/components/S
 
 export const metadata: Metadata = {
   title: "Certifications",
-  description: "25 certifications across AWS, Azure, IBM AI, Google, Cisco, MikroTik, Grandstream, Anthropic, Harvard. CCNA and Anthropic developer courses in progress.",
+  description: "28 certifications across AWS, Azure, IBM AI, Google, Cisco, MikroTik, Grandstream, Cambium, Anthropic, Harvard. Anthropic developer courses in progress.",
 };
 
 type Cert = {
@@ -59,7 +59,7 @@ export default function CertsPage() {
               Self-directed learning across cloud, AI, networking, and software — mostly built around things I was already doing. I don&apos;t collect badges; I study something until I can actually use it, then I find the cert that proves it.
             </p>
             <p className="font-inter text-base text-[#6B6B6B] leading-relaxed">
-              Issuers: AWS, Microsoft, IBM, Google, Cisco, MikroTik, Grandstream, Anthropic, Harvard Online, Yoobee, Massey University, Whitecliffe. CCNA in active lab prep.
+              Issuers: AWS, Microsoft, IBM, Google, Cisco, MikroTik, Grandstream, Cambium Networks, Anthropic, Harvard Online, Yoobee, Massey University, Whitecliffe.
             </p>
           </div>
         </FadeIn>

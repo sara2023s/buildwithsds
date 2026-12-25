@@ -29,18 +29,19 @@ const siteUrl = "https://buildwithsds.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Sara da Silva — IT support engineer who builds, New Zealand",
+    default: "Sara da Silva — IT field engineer who builds, New Zealand",
     template: "%s · Sara da Silva",
   },
   description:
-    "25 certs across AWS, Azure, IBM AI, Cisco, MikroTik, Anthropic. ISP support by day, shipping React and Node by night. Three client websites, five live apps. Open to Level 2 support, sysadmin, or full-stack engineering.",
+    "IT Field Engineer at Fusion Networks, looking after Taranaki schools by day and shipping React and Node by night. 28 certs across AWS, Azure, IBM AI, Cisco, MikroTik, Anthropic. Three client websites, five live apps.",
   keywords: [
+    "IT field engineer",
     "IT support",
+    "systems administration",
     "full stack developer",
     "New Plymouth",
     "New Zealand",
     "MTCNA",
-    "CCNA",
     "React",
     "Node",
     "Sara da Silva",
@@ -53,23 +54,23 @@ export const metadata: Metadata = {
     locale: "en_NZ",
     url: siteUrl,
     siteName: "Build With SDS",
-    title: "Sara da Silva — IT support engineer who builds",
+    title: "Sara da Silva — IT field engineer who builds",
     description:
-      "25 certs across AWS, Azure, IBM AI, Cisco, MikroTik, Anthropic. ISP support by day, shipping React and Node by night. Open to Level 2 support, sysadmin, or full-stack engineering.",
+      "IT Field Engineer at Fusion Networks, looking after Taranaki schools by day and shipping React and Node by night. 28 certs across AWS, Azure, IBM AI, Cisco, MikroTik, Anthropic.",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Sara da Silva — IT support engineer who builds",
+        alt: "Sara da Silva — IT field engineer who builds",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sara da Silva — IT support engineer who builds",
+    title: "Sara da Silva — IT field engineer who builds",
     description:
-      "25 certs across AWS, Azure, IBM AI, Cisco, MikroTik, Anthropic. ISP support by day, shipping React and Node by night. Open to Level 2 support, sysadmin, or full-stack engineering.",
+      "IT Field Engineer at Fusion Networks, looking after Taranaki schools by day and shipping React and Node by night. 28 certs across AWS, Azure, IBM AI, Cisco, MikroTik, Anthropic.",
     images: ["/opengraph-image"],
     creator: "@sara2023s",
   },
